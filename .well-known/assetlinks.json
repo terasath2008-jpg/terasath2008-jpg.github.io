@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.terasath2008_jpg.twa",
+        "sha256_cert_fingerprints": ["AD:1C:8D:A4:27:C2:06:41:D2:63:84:61:A2:4B:4F:CB:A3:5D:2B:FF:CE:59:C1:E0:36:FA:DF:AF:79:9E:F2:14"]
+      }
+    }]
