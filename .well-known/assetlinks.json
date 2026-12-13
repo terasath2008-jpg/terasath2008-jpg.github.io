@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.terasath2008_jpg.twa",
-        "sha256_cert_fingerprints": ["AD:1C:8D:A4:27:C2:06:41:D2:63:84:61:A2:4B:4F:CB:A3:5D:2B:FF:CE:59:C1:E0:36:FA:DF:AF:79:9E:F2:14"]
+        "sha256_cert_fingerprints": ["12:48:00:9B:5D:6E:D1:B8:80:A6:01:B7:C6:54:02:9A:03:75:29:B9:9A:F2:06:5E:26:08:E6:E9:BB:CA:88:6B", "AD:1C:8D:A4:27:C2:06:41:D2:63:84:61:A2:4B:4F:CB:A3:5D:2B:FF:CE:59:C1:E0:36:FA:DF:AF:79:9E:F2:14"]
       }
     }]
